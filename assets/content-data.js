@@ -2,7 +2,7 @@ window.PORTFOLIO_CONTENT = {
   "schemaVersion": 1,
   "github": {
     "user": "f2015805589",
-    "syncedAt": "2026-12-10T14:32:25.665Z",
+    "syncedAt": "2026-12-11T15:19:08.629Z",
     "status": "ok",
     "repos": [
       {
@@ -41,7 +41,7 @@ window.PORTFOLIO_CONTENT = {
     "user": "shen-feng-60-57",
     "articles": [],
     "profileURL": "https://www.zhihu.com/people/shen-feng-60-57/posts",
-    "checkedAt": "2026-12-10T14:32:25.665Z",
+    "checkedAt": "2026-12-11T15:19:08.629Z",
     "status": "blocked"
   }
 };
