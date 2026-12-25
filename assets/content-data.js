@@ -2,7 +2,7 @@ window.PORTFOLIO_CONTENT = {
   "schemaVersion": 1,
   "github": {
     "user": "f2015805589",
-    "syncedAt": "2026-12-24T06:15:06.699Z",
+    "syncedAt": "2026-12-25T06:13:50.874Z",
     "status": "ok",
     "repos": [
       {
@@ -24,16 +24,6 @@ window.PORTFOLIO_CONTENT = {
         "fork": false,
         "archived": false,
         "updatedAt": "2026-08-18T01:49:34Z"
-      },
-      {
-        "name": "Feng-BlenderAIAgent",
-        "url": "https://github.com/f2015805589/Feng-BlenderAIAgent",
-        "description": "BlenderAIAgent工具",
-        "language": "Python",
-        "stars": 4,
-        "fork": false,
-        "archived": false,
-        "updatedAt": "2026-04-02T10:43:00Z"
       }
     ]
   },
@@ -41,7 +31,7 @@ window.PORTFOLIO_CONTENT = {
     "user": "shen-feng-60-57",
     "articles": [],
     "profileURL": "https://www.zhihu.com/people/shen-feng-60-57/posts",
-    "checkedAt": "2026-12-24T06:15:06.699Z",
+    "checkedAt": "2026-12-25T06:13:50.874Z",
     "status": "blocked"
   }
 };
